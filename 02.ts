@@ -35,7 +35,6 @@ function commonCharsMap(words: string[]): string[] {
       result.push(String.fromCharCode(c + A));
     }
   }
-
   return result;
 }
 
